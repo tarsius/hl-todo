@@ -1,12 +1,12 @@
 ;;; hl-todo.el --- Highlight TODO and similar keywords  -*- lexical-binding:t -*-
 
-;; Copyright (C) 2013-2026 Jonas Bernoulli
+;; Copyright (C) 2013-2027 Jonas Bernoulli
 
 ;; Author: Jonas Bernoulli <emacs.hl-todo@jonas.bernoulli.dev>
 ;; Homepage: https://github.com/tarsius/hl-todo
 ;; Keywords: convenience
 
-;; Package-Version: 3.9.5
+;; Package-Version: 3.9.6
 ;; Package-Requires: (
 ;;     (emacs    "28.1")
 ;;     (compat   "31.1")
